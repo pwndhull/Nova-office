@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: MPL-2.0 -->
 # Nova-Office LibreOffice build (macOS arm64) — status
 
-- Last run: [#342](https://github.com/pwndhull/Nova-office/actions/runs/47705930913) — 2026-12-06 21:46 UTC
+- Last run: [#343](https://github.com/pwndhull/Nova-office/actions/runs/47741560440) — 2026-12-07 03:19 UTC
 - Build completed: **false**   ·   resume attempts: 0/20
 
 ```
