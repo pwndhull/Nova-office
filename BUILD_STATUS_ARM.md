@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: MPL-2.0 -->
 # Nova-Office LibreOffice build (aarch64) — status
 
-- Last run: [#397](https://github.com/pwndhull/Nova-office/actions/runs/51417122349) — 2026-12-23 19:18 UTC
+- Last run: [#398](https://github.com/pwndhull/Nova-office/actions/runs/51476933974) — 2026-12-24 00:51 UTC
 - Build completed: **false**   ·   resume attempts: 0/20
 
 ```
